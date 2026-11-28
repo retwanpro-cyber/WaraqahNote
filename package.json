@@ -1,7 +1,7 @@
 {
   "name": "waraqah-note",
   "version": "1.1.0",
-  "description": "WaraqahNote - fast offline notes for Windows 10/11, Arabic & English | ورقة نوت - تدوين ملاحظات سريع وبدون إنترنت",
+  "description": "WaraqahNote - fast offline notes app for Windows 10 and 11, in Arabic and English",
   "main": "electron/main.cjs",
   "author": "Radwan Almsora",
   "type": "module",
