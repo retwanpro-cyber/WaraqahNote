@@ -1,7 +1,7 @@
 {
   "name": "waraqah-note",
-  "version": "1.0.0",
-  "description": "تطبيق ورقة نوت - تدوين ملاحظات سريع وبدون إنترنت لويندوز 10 و 11",
+  "version": "1.1.0",
+  "description": "WaraqahNote - fast offline notes for Windows 10/11, Arabic & English | ورقة نوت - تدوين ملاحظات سريع وبدون إنترنت",
   "main": "electron/main.cjs",
   "author": "Radwan Almsora",
   "type": "module",
@@ -9,11 +9,11 @@
     "dev": "vite",
     "build": "vite build",
     "electron:dev": "concurrently \"vite\" \"wait-on tcp:3000 && electron electron/main.cjs\"",
-    "build:msix": "npm run build && electron-builder --win appx --x64",
-    "build:exe": "npm run build && electron-builder --win nsis portable --x64"
+    "build:msix": "npm run build && electron-builder --win appx --x64 --publish never",
+    "build:exe": "npm run build && electron-builder --win nsis portable --x64 --publish never",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "lucide-react": "^0.475.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -55,8 +55,12 @@
       "publisher": "CN=DB86E487-92CC-4FB9-BDBC-F161416E3A4E",
       "publisherDisplayName": "Radwan Almsora",
       "displayName": "WaraqahNote",
-      "backgroundColor": "#0f172a",
-      "showNameOnTiles": true
+      "backgroundColor": "#0d9488",
+      "showNameOnTiles": true,
+      "languages": [
+        "en-US",
+        "ar-SA"
+      ]
     },
     "nsis": {
       "oneClick": false,
